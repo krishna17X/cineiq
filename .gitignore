@@ -1,0 +1,21 @@
+# data and trained artifacts (large, rebuilt by `make all`)
+data/
+artifacts/
+app/static/posters/
+mlflow.db
+mlruns/
+# the original v1 notebooks and scratch scripts stay local
+legacy/
+
+# python / os
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.pytest_cache/
+
+# logs
+reports/*.log
+
+# local tooling
+.claude/

@@ -1,0 +1,19 @@
+{
+  "hybrid + explanations": {
+    "p50_ms": 46.3,
+    "p95_ms": 64.2
+  },
+  "hybrid, no explanations": {
+    "p50_ms": 19.0,
+    "p95_ms": 34.8
+  },
+  "hybrid + MMR diversity": {
+    "p50_ms": 45.0,
+    "p95_ms": 59.3
+  },
+  "EASE only": {
+    "p50_ms": 1.8,
+    "p95_ms": 3.2
+  },
+  "engine_load_seconds": 6.7
+}
